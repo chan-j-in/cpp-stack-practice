@@ -21,5 +21,11 @@ int main() {
 	cout << "top : " << stackInt.top() << endl;
 	cout << "size : " << stackInt.getSize() << endl;
 
+	while (!stackInt.isEmpty()) {
+		cout << stackInt.pop() << endl;
+	}
+
+	cout << "top : " << stackInt.top() << endl;
+	cout << "size : " << stackInt.getSize() << endl;
 	return 0;
 }
