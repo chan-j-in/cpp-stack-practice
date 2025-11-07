@@ -71,8 +71,12 @@ public:
 		return data;
 	}
 
-	bool isEmpty() const{
-		return size == 0;
+	T top() {
+		if (isEmpty()) return T{};
+		return begin->next->data;
 	}
+
+	bool isEmpty() const { return size == 0; }
+
 };
 
