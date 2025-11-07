@@ -47,7 +47,7 @@ public:
 
 public:
 	void push(const T& data) {
-		PNODE node = node;
+		PNODE node = new NODE;
 		node->data = data;
 
 		PNODE temp = begin->next;
@@ -77,6 +77,6 @@ public:
 	}
 
 	bool isEmpty() const { return size == 0; }
-
+	unsigned int getSize() const { return size; }
 };
 
